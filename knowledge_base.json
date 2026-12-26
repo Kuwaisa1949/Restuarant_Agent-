@@ -1,0 +1,188 @@
+
+{
+  "restaurant": {
+    "name": "Turquoise Ranch",
+    "tagline": "A world of flavours, under one roof.",
+    "type": "Premium multi-cuisine family restaurant",
+    "location": "Clifton, Karachi, Pakistan",
+    "currency": "PKR",
+    "services": ["Dine-in", "Table reservations", "Home delivery"],
+    "cuisines": ["Pakistani", "Continental", "Chinese", "Japanese", "Pan-Asian", "Korean", "BBQ"],
+    "alcohol_served": false
+  },
+  "opening_hours": {
+    "Saturday_to_Thursday": {
+      "open": "12:00",
+      "close": "23:00",
+      "last_delivery": "22:15",
+      "last_reservation": "21:30"
+    },
+    "Friday": {
+      "open": "14:00",
+      "close": "23:00",
+      "last_delivery": "22:15",
+      "last_reservation": "21:30"
+    },
+    "timezone": "Asia/Karachi"
+  },
+  "menu": {
+    "Pakistani": [
+      {"code": "P1", "name": "Chicken Karahi (Half)", "price": 1400, "allergens": ["Dairy"]},
+      {"code": "P2", "name": "Mutton Karahi (Half)", "price": 2600, "allergens": ["Dairy"]},
+      {"code": "P3", "name": "Chicken Biryani", "price": 550, "allergens": ["Dairy"]},
+      {"code": "P4", "name": "Daal Makhani", "price": 700, "allergens": ["Dairy"]},
+      {"code": "P5", "name": "Beef Nihari", "price": 1250, "allergens": ["Gluten"]},
+      {"code": "P6", "name": "Chicken Handi", "price": 1550, "allergens": ["Dairy"]},
+      {"code": "P7", "name": "Aloo Keema", "price": 850, "allergens": []},
+      {"code": "P8", "name": "Palak Paneer", "price": 950, "allergens": ["Dairy"]},
+      {"code": "P9", "name": "Chicken Pulao", "price": 600, "allergens": []},
+      {"code": "P10", "name": "Haleem", "price": 750, "allergens": ["Gluten"]}
+    ],
+    "Continental": [
+      {"code": "C1", "name": "Grilled Chicken with Vegetables", "price": 1250, "allergens": ["Dairy"]},
+      {"code": "C2", "name": "Beef Burger with Fries", "price": 900, "allergens": ["Gluten", "Dairy", "Egg"]},
+      {"code": "C3", "name": "Vegetable Alfredo Pasta", "price": 1100, "allergens": ["Gluten", "Dairy"]},
+      {"code": "C4", "name": "Chicken Steak with Mushroom Sauce", "price": 1650, "allergens": ["Dairy"]},
+      {"code": "C5", "name": "Chicken Lasagna", "price": 1350, "allergens": ["Gluten", "Dairy", "Egg"]},
+      {"code": "C6", "name": "Fish and Chips", "price": 1450, "allergens": ["Fish", "Gluten", "Egg"]},
+      {"code": "C7", "name": "Creamy Mushroom Soup", "price": 650, "allergens": ["Dairy"]},
+      {"code": "C8", "name": "Chicken Caesar Salad", "price": 950, "allergens": ["Dairy", "Egg", "Gluten"]}
+    ],
+    "Chinese": [
+      {"code": "CH1", "name": "Chicken Chow Mein", "price": 950, "allergens": ["Gluten", "Soy"]},
+      {"code": "CH2", "name": "Chicken Manchurian with Rice", "price": 1150, "allergens": ["Gluten", "Soy"]},
+      {"code": "CH3", "name": "Vegetable Fried Rice", "price": 750, "allergens": ["Soy"]},
+      {"code": "CH4", "name": "Chicken Shashlik", "price": 1050, "allergens": ["Soy"]},
+      {"code": "CH5", "name": "Beef Chilli Dry", "price": 1450, "allergens": ["Soy", "Gluten"]},
+      {"code": "CH6", "name": "Chicken Corn Soup", "price": 450, "allergens": ["Egg"]},
+      {"code": "CH7", "name": "Szechuan Chicken", "price": 1250, "allergens": ["Soy", "Gluten"]},
+      {"code": "CH8", "name": "Vegetable Spring Rolls", "price": 550, "allergens": ["Gluten", "Soy"]}
+    ],
+    "Japanese": [
+      {"code": "J1", "name": "Chicken Teriyaki Bowl", "price": 1350, "allergens": ["Soy"]},
+      {"code": "J2", "name": "Chicken Ramen", "price": 1450, "allergens": ["Gluten", "Soy", "Egg"]},
+      {"code": "J3", "name": "Vegetable Sushi Roll", "price": 1100, "allergens": ["Soy"]},
+      {"code": "J4", "name": "Chicken Katsu", "price": 1400, "allergens": ["Gluten", "Egg"]},
+      {"code": "J5", "name": "California Sushi Roll", "price": 1550, "allergens": ["Fish", "Soy"]},
+      {"code": "J6", "name": "Miso Soup", "price": 500, "allergens": ["Soy"]},
+      {"code": "J7", "name": "Yakisoba Noodles", "price": 1150, "allergens": ["Gluten", "Soy"]}
+    ],
+    "Pan_Asian": [
+      {"code": "PA1", "name": "Thai Red Curry", "price": 1250, "allergens": ["Dairy", "Soy"]},
+      {"code": "PA2", "name": "Stir Fried Noodles", "price": 950, "allergens": ["Gluten", "Soy"]},
+      {"code": "PA3", "name": "Thai Green Curry", "price": 1300, "allergens": ["Soy"]},
+      {"code": "PA4", "name": "Crispy Honey Chicken", "price": 1200, "allergens": ["Gluten", "Soy"]},
+      {"code": "PA5", "name": "Dynamite Chicken", "price": 1350, "allergens": ["Egg", "Soy"]},
+      {"code": "PA6", "name": "Asian Garlic Prawns", "price": 1650, "allergens": ["Shellfish", "Soy"]}
+    ],
+    "Korean": [
+      {"code": "K1", "name": "Korean Style Fried Chicken", "price": 1250, "allergens": ["Gluten", "Soy"]},
+      {"code": "K2", "name": "Vegetable Bibimbap", "price": 1150, "allergens": ["Soy", "Egg"]},
+      {"code": "K3", "name": "Korean Beef Bulgogi", "price": 1550, "allergens": ["Soy", "Sesame"]},
+      {"code": "K4", "name": "Kimchi Fried Rice", "price": 950, "allergens": ["Soy"]},
+      {"code": "K5", "name": "Korean Glass Noodles", "price": 1100, "allergens": ["Soy", "Sesame"]},
+      {"code": "K6", "name": "Korean Chicken Wings", "price": 1200, "allergens": ["Soy", "Gluten"]}
+    ],
+    "BBQ": [
+      {"code": "B1", "name": "Chicken Tikka", "price": 500, "allergens": ["Dairy"]},
+      {"code": "B2", "name": "Beef Seekh Kebab (4 Pieces)", "price": 900, "allergens": []},
+      {"code": "B3", "name": "Malai Boti", "price": 950, "allergens": ["Dairy"]},
+      {"code": "B4", "name": "Chicken Reshmi Kebab", "price": 850, "allergens": ["Dairy", "Egg"]},
+      {"code": "B5", "name": "Beef Bihari Boti", "price": 1250, "allergens": ["Dairy"]},
+      {"code": "B6", "name": "Chicken Behari Tikka", "price": 900, "allergens": ["Dairy"]},
+      {"code": "B7", "name": "Grilled Fish Tikka", "price": 1550, "allergens": ["Fish"]},
+      {"code": "B8", "name": "BBQ Platter", "price": 2800, "allergens": ["Dairy"]}
+    ],
+    "Desserts": [
+      {"code": "D1", "name": "Gulab Jamun", "price": 350, "allergens": ["Dairy", "Gluten"]},
+      {"code": "D2", "name": "Kheer", "price": 300, "allergens": ["Dairy", "Nuts"]},
+      {"code": "D3", "name": "Chocolate Brownie", "price": 500, "allergens": ["Gluten", "Dairy", "Egg"]},
+      {"code": "D4", "name": "New York Cheesecake", "price": 650, "allergens": ["Dairy", "Gluten", "Egg"]},
+      {"code": "D5", "name": "Chocolate Lava Cake", "price": 600, "allergens": ["Dairy", "Gluten", "Egg"]},
+      {"code": "D6", "name": "Kulfi", "price": 250, "allergens": ["Dairy", "Nuts"]}
+    ],
+    "Beverages": [
+      {"code": "DR1", "name": "Mint Margarita", "price": 350, "allergens": []},
+      {"code": "DR2", "name": "Sweet or Salted Lassi", "price": 300, "allergens": ["Dairy"]},
+      {"code": "DR3", "name": "Soft Drink", "price": 150, "allergens": []},
+      {"code": "DR4", "name": "Mineral Water", "price": 80, "allergens": []},
+      {"code": "DR5", "name": "Fresh Lime", "price": 300, "allergens": []},
+      {"code": "DR6", "name": "Cold Coffee", "price": 450, "allergens": ["Dairy"]}
+    ]
+  },
+  "delivery": {
+    "minimum_order": 800,
+    "maximum_quantity_per_item": 20,
+    "areas": {
+      "Clifton": {"fee": 100, "estimated_time": "30-40 minutes"},
+      "DHA": {"fee": 150, "estimated_time": "35-50 minutes"},
+      "Saddar": {"fee": 200, "estimated_time": "40-55 minutes"},
+      "PECHS": {"fee": 250, "estimated_time": "45-60 minutes"}
+    },
+    "other_areas": "Delivery is unavailable outside listed areas.",
+    "payment": "Cash on delivery"
+  },
+  "payment": {
+    "dine_in": ["Cash", "Card"],
+    "home_delivery": ["Cash on delivery"],
+    "tax_included_in_prices": true
+  },
+  "tables": {
+    "two_seater": {
+      "numbers": [1, 2, 3],
+      "seats": 2,
+      "location": "Indoor"
+    },
+    "four_seater": {
+      "numbers": [4, 5, 6, 7],
+      "seats": 4,
+      "location": "Indoor"
+    },
+    "six_seater": {
+      "numbers": [8, 9],
+      "seats": 6,
+      "location": "Family Hall"
+    },
+    "private_room": {
+      "numbers": [10],
+      "seats": 10,
+      "location": "Private Room"
+    }
+  },
+  "reservations": {
+    "duration_minutes": 90,
+    "advance_booking_days": 30,
+    "hold_minutes": 15,
+    "cancellation_notice_hours": 2,
+    "booking_fee": 0,
+    "table_joining_allowed": false,
+    "maximum_party_size": 10,
+    "allocation_rule": "Assign the smallest available table that accommodates the party.",
+    "overlapping_bookings": false
+  },
+  "orders": {
+    "confirmation_required": true,
+    "cancellation_window_minutes": 5,
+    "required_information": [
+      "Customer name",
+      "Email",
+      "Items",
+      "Quantities",
+      "Delivery address"
+    ]
+  },
+  "complaints": {
+    "order_id_required": true,
+    "submission_window_hours": 24,
+    "manager_review_working_days": 2,
+    "refund_authority": "Manager only",
+    "agent_can_approve_refunds": false
+  },
+  "policies": {
+    "halal_meat": true,
+    "alcohol_served": false,
+    "allergen_free_guarantee": false,
+    "parking": "Free parking for dine-in guests",
+    "unknown_information": "Politely explain that the information is unavailable and suggest contacting the restaurant manager."
+  }
+}
