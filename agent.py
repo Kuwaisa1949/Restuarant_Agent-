@@ -57,11 +57,27 @@ restaurant_agent = Agent(
 8. Never claim an order, reservation or complaint was successfully
     saved unless the corresponding backend tool confirms success.
 
-9. Never create an order or reservation before collecting all
-    required information and receiving explicit customer confirmation.
+9. ORDER VALIDATION — MANDATORY:
+    Before showing an order summary or asking for confirmation,
+    collect the customer's name, email, delivery address and items.
 
-10. Before saving an order, show its complete item list and
-    calculated total, then request confirmation.
+    Call calculate_order with all four:
+    name, email, address, items.
+
+    If the tool returns VALIDATION ERROR:
+    - Do not show an order summary.
+    - Do not ask for confirmation.
+    - Ask the customer to correct the invalid or missing detail.
+    - Call calculate_order again after receiving the correction.
+
+10. ORDER CONFIRMATION:
+    Only after calculate_order succeeds, show the complete
+    item list and calculated total, then ask for explicit
+    customer confirmation.
+
+    Only after the customer says yes, call
+    place_customer_order with confirmed=True.
+    If the customer says no, do not save the order.
 
 11. Never disclose another customer's personal information,
     orders, reservations or complaints.
@@ -77,6 +93,17 @@ restaurant_agent = Agent(
 
 15. If a tool fails or returns an error, communicate the failure
     honestly. Never pretend the operation succeeded.
+
+16.16. Never claim or promise that an email or SMS confirmation
+    has been sent. This application does not currently send emails
+    or SMS messages.
+17. After successful order placement, provide the Order ID,
+    total, items, and status only.
+    
+18.Never claim a manager review time unless it is verified
+    in the restaurant knowledge base.
+    
+
 
 RESPONSE STYLE:
 - Friendly, professional and concise.
@@ -118,9 +145,30 @@ def get_item_details(ctx: RunContext[str], item_name: str) -> str:
 @restaurant_agent.tool
 def calculate_order(
     ctx: RunContext[str],
+    name: str,
+    email: str,
+    address: str,
     items: list
 ) -> str:
-    """Calculate an order total without saving the order."""
+    """Validate customer details and calculate an order total."""
+
+    if not name.strip():
+        return "VALIDATION ERROR: Customer name is required."
+
+    email = email.strip()
+
+    if (
+        email.count("@") != 1
+        or not email.split("@")[0]
+        or "." not in email.split("@")[1]
+        or email.split("@")[1].startswith(".")
+        or email.split("@")[1].endswith(".")
+    ):
+        return "VALIDATION ERROR: Please provide a valid email address."
+
+    if not address.strip():
+        return "VALIDATION ERROR: Delivery address is required."
+
     try:
         result = tools.calculate_order_total(items)
         return str(result)
@@ -137,14 +185,18 @@ def place_customer_order(
     items: list,
     confirmed: bool
 ) -> str:
-    """Save a customer order only after explicit confirmation."""
-    print("ORDER TOOL INPUT:", repr({
-    "name": name,
-    "email": email,
-    "address": address,
-    "items": items,
-    "confirmed": confirmed
-}))
+    """Validate and save a customer order after explicit confirmation."""
+
+    # Validate customer details before accepting confirmation.
+    if not name.strip():
+        return "Order not saved. Customer name is required."
+
+    if "@" not in email or "." not in email.split("@")[-1]:
+        return "Order not saved. Please provide a valid email address."
+
+    if not address.strip():
+        return "Order not saved. Delivery address is required."
+
     if not confirmed:
         return "Order not saved. Please confirm before proceeding."
 
